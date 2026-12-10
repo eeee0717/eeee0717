@@ -38,7 +38,4 @@
 
 ## GitHub Overview
 
-<p align="center">
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=eeee0717&amp;theme=tokyonight" alt="GitHub stats" width="340" height="200">
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=eeee0717&amp;theme=tokyonight" alt="Top languages" width="340" height="200">
-</p>
+[![GitHub Roast 评分卡](https://ghfind.com/api/card/mini/eeee0717?variant=radar&lang=zh)](https://ghfind.com/u/eeee0717?ref=badge)
